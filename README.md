@@ -41,6 +41,7 @@ The project starts with **Windows** and a **Rust-based core**. Linux and macOS a
 - [Competitive analysis](docs/COMPETITIVE_ANALYSIS.md) — tools reviewed, useful patterns, reported pain points and product gaps.
 - [Safety model](docs/SAFETY_MODEL.md) — identity, ownership, destructive-action and data-minimization rules.
 - [Architecture](docs/architecture.md) — current data flow and planned module boundaries.
+- [Competitive landscape & product audit (2026-12-23)](docs/competitive-landscape-2026-12-23.md) — catalogue of 100 related tools, source/UI review, gaps and proposed differentiation.
 - [Contributing](CONTRIBUTING.md) — development and contribution guidelines.
 - [Security policy](SECURITY.md) — responsible vulnerability reporting.
 
@@ -90,4 +91,3 @@ Process and socket data is collected locally and is not sent to a remote service
 ## License
 
 No license has been selected yet. Until one is added, all rights are reserved by the copyright holder. Do not assume the code is available for reuse.
-
